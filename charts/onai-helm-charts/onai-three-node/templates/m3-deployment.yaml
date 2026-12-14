@@ -88,7 +88,7 @@ spec:
             {{- if .Values.m3.service.externalEnabled }}
             - name: external
               containerPort: {{ .Values.m3.service.externalPort }}
-              protocol: TCP
+              protocol: UDP
             {{- end }}
           env:
             - name: INTERNAL_PORT
